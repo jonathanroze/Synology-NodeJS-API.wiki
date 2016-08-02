@@ -7,7 +7,7 @@ You need to download this repo and linked with your application like this :
 
 ```javascript
 
-var syno = require("./yourpath/synologyAPI");
+var Syno = require("./yourpath/synologyAPI");
 
 ```
 
@@ -16,7 +16,7 @@ var syno = require("./yourpath/synologyAPI");
 Create a Synology object 
 
 ```javascript
-var data = new syno(
+var syno = new Syno(
     protocol = "HTTP",
     address = "192.168.0.20",
     port = "5000",
@@ -38,7 +38,7 @@ debug | No  | No  | bool  | To write data in the console
 Now, you can login to your Synology server like
 
 ```javascript
-data.Auth.Connect().then(function(value) {
+syno.Auth.Connect().then(function(value) {
 
     console.log("I'm log!");
 
