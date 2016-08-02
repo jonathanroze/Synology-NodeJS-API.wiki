@@ -4,7 +4,7 @@ First of all your need to create an Synology Object and login to your Synology S
 
 #Methods: 
 
-**getTasks**
+## getTasks
 
 Description : getTasks return all your tasks in DownloadStation
 
@@ -70,7 +70,8 @@ Task Object
 	"title": "Myfile.mkv",
 	"type": "http",
 	"username": "admin"
-}```
+}
+```
 
 ***
 
