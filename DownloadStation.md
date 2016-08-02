@@ -31,10 +31,9 @@ If **not** ok
 
 Name  | Type | Description
 ----- |------|-------------
-Total | int  | Total of tasks get
-Success | bool  | If all is ok, is true
-Tasks | Array<Task>  | Array of your task
-Offset |int  | Offset return by your NAS
+Success | bool  | If all isn't ok, is false
+Message | string  | Description of error
+
 
 
 ***
