@@ -33,3 +33,18 @@ port    | No    | 5000  | string  |
 username | Yes  | No  | string  | Your Synology username
 password | Yes  | No  | string  | Your Synology password
 debug | No  | No  | bool  | To write data in the console
+
+
+Now, you can login to your Synology server like
+
+```javascript
+data.Auth.Connect().then(function(value) {
+
+    console.log("I'm log!");
+
+
+}, function(reason) {
+    console.log("Error : " + reason.Message);
+
+});
+```
