@@ -36,6 +36,42 @@ Message | string  | Description of error
 
 
 
+Task Object
+
+```javascript
+{
+	"additional": {
+		"detail": {
+			"completed_time": 1467021216,
+			"connected_leechers": 0,
+			"connected_peers": 0,
+			"connected_seeders": 0,
+			"create_time": 1467021085,
+			"destination": "path/to/folder",
+			"seedelapsed": 0,
+			"started_time": 1467021089,
+			"total_peers": 0,
+			"total_pieces": 0,
+			"unzip_password": "",
+			"uri": "http://myfile.com/file",
+			"waiting_seconds": 0
+		},
+		"transfer": {
+			"downloaded_pieces": 0,
+			"size_downloaded": 1432079673,
+			"size_uploaded": 0,
+			"speed_download": 0,
+			"speed_upload": 0
+		}
+	},
+	"id": "dbid_881",
+	"size": 1432079673,
+	"status": "finished",
+	"title": "Myfile.mkv",
+	"type": "http",
+	"username": "admin"
+}```
+
 ***
 
 
