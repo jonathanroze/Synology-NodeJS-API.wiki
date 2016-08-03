@@ -1,5 +1,5 @@
 ### First step
-First of all your need to create an Synology Object and login to your Synology Server, to process -> [Go here](http://ff.fr) 
+First of all your need to create an Synology Object and login to your Synology Server, to process -> [Go here](https://github.com/Clowning/Synology-NodeJS-API/wiki/Initialization) 
 
 
 #Methods: 
