@@ -48,3 +48,5 @@ syno.Auth.Connect().then(function(value) {
 
 });
 ```
+
+To see how to login to your Synology Server -> [Go here](https://github.com/Clowning/Synology-NodeJS-API/wiki/Authentification)
