@@ -75,6 +75,42 @@ Task Object
 
 ***
 
+## getConfiguration
+
+Description : getConfiguration return your current configuration about your DownloadStation system
+
+Parameters : No
+
+Return :
+
+If ok
+
+Name  | Type | Description
+----- |------|-------------
+Data | array  | Your can get 'is_manager', 'version' and 'version_string'
+Success | bool  | If all is ok, is true
 
 
+If **not** ok
+
+Name  | Type | Description
+----- |------|-------------
+Success | bool  | If all isn't ok, is false
+Message | string  | Description of error
+
+
+Task Object
+
+```javascript
+{
+  "data": {
+    "is_manager": true,
+    "version": 3409,
+    "version_string": "3.7-3409"
+  },
+  "success": true
+}
+```
+
+***
 
