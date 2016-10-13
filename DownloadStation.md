@@ -95,8 +95,8 @@ If **not** ok
 
 Name  | Type | Description
 ----- |------|-------------
-Success | bool  | If all isn't ok, is false
-Message | string  | Description of error
+success | bool  | If all isn't ok, is false
+message | string  | Description of error
 
 
 Task Object
