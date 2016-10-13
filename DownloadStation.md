@@ -75,9 +75,9 @@ Task Object
 
 ***
 
-## getConfiguration
+## getInfo
 
-Description : getConfiguration return your current configuration about your DownloadStation system
+Description : getInfo return your current info about your DownloadStation system
 
 Parameters : No
 
